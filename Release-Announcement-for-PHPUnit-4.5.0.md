@@ -5,6 +5,10 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.5
 * Out-of-the-Box support for [Prophecy](https://phpunit.de/manual/current/en/test-doubles.html#test-doubles.prophecy)
 * Added `--columns <n>` commandline option to set the number of columns to use for progress output. `--columns max` may be used to use the maximum number of columns available in the current terminal.
 
+## Deprecated Settings
+
+The `--strict` commandline option as well as the `strict` attribute of the XML configuration have been deprecated. These settings activate all [risky tests](https://phpunit.de/manual/current/en/risky-tests.html) checks which can be undesired. Use the fine-grained options to activate only the checks you need instead.
+
 ## Obtaining PHPUnit 4.5
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
