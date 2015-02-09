@@ -1,4 +1,4 @@
-The PHPUnit development team announces the immediate availability of PHPUnit 4.5.0. This release adds new features and fixes bugs. A detailed list of changes is available [[here|ChangeLog for PHPUnit 4.5]].
+The PHPUnit development team announces the immediate availability of PHPUnit 4.5.0. This release adds new features and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/4.5/ChangeLog-4.5.md).
 
 ## New Features
 
