@@ -2,6 +2,12 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.6
 
 ## New Features
 
+* PHPUnit can now optionally mark a test as risky when global variabes, super-global variables, or static attributes in user-defined classes are modified during the execution of a test. You can use the `--strict-global-state` command-line option and the `beStrictAboutChangesToGlobalState` configuration setting for enabling this check.
+
+## Changes
+
+* The PHAR build of PHPUnit no longer uses an autoloader to load PHPUnit's own classes and instead statically loads all classes on startup. While this has the potential to slightly increase the memory footprint of PHPUnit it does fix problems such as [#1599](https://github.com/sebastianbergmann/phpunit/issues/1599).
+
 ## Obtaining PHPUnit 4.6
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
