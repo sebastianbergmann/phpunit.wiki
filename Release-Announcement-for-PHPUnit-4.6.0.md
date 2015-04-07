@@ -6,8 +6,7 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.6
 
 ## Changes
 
-* The PHAR build of PHPUnit no longer uses an autoloader to load PHPUnit's own classes and instead statically loads all classes (as well as [Functions.php](https://github.com/sebastianbergmann/phpunit/blob/4.6/src/Framework/Assert/Functions.php)) on startup. While this has the potential to slightly increase the memory footprint of PHPUnit it does fix problems such as [#1599](https://github.com/sebastianbergmann/phpunit/issues/1599).
-* When installed through Composer, the [Functions.php](https://github.com/sebastianbergmann/phpunit/blob/4.6/src/Framework/Assert/Functions.php) file is now "auto-loaded". You do not need to, and must not, include it yourself anymore.
+* The PHAR build of PHPUnit no longer uses an autoloader to load PHPUnit's own classes and instead statically loads all classes on startup. While this has the potential to slightly increase the memory footprint of PHPUnit it does fix problems such as [#1599](https://github.com/sebastianbergmann/phpunit/issues/1599).
 
 ## Obtaining PHPUnit 4.6
 
