@@ -20,7 +20,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 # Support
 
-A major release series such as `4.X` MUST be be supported for at least one year after the initial stable version (`5.0.0`) of the next major release series (`5.X`) is released.
+A major release series such as `4.X` MUST be supported for at least one year after the initial stable version (`5.0.0`) of the next major release series (`5.X`) is released.
 
 The support for a minor release series such as `4.0` SHOULD end when a new minor version (such as `4.1.0`) or a new major version (such as `5.0.0`) is released.
 
