@@ -2,11 +2,14 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.7
 
 ## New Features
 
-* TBD
+* The HTML code coverage report now uses different shades of green depending on whether a line of code is covered by large tests (light green), medium tests (medium green), or small tests (dark green)
+* Support for the `--INI--` section of PHPT tests was added
 
 ## Changes
 
-* TBD
+* Tests not annotated with `@small`, `@medium`, or `@large` are no longer treated as being annotated with `@small`
+* To be consistent with the printing of PHP runtime information, the configuration file used is only printed in verbose mode
+* A warning is now printed when code coverage data is collected but no whitelist is configured
 
 ## Obtaining PHPUnit 4.7
 
