@@ -2,11 +2,14 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.8
 
 ## New Features
 
-TBD
+* The `@testWith` annotation was added as "syntactic sugar" for defining data providers
+* The `--no-coverage` commandline option was added for ignoring any code coverage configuration from the configuration file
+* The `--check-version` commandline option was added for checking whetherthe current version of PHPUnit is used (PHAR only)
 
 ## Changes
 
-TBD
+* The argument check of `assertContains()` and `assertNotContains()` is now more strict
+* The name of the default group was changed from `__nogroup__` to `default`
 
 ## Obtaining PHPUnit 4.8
 
