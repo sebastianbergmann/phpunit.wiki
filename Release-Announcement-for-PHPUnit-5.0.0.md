@@ -22,6 +22,10 @@ According to [our release process](https://github.com/sebastianbergmann/phpunit/
 
 Active support for PHP 5.3 ended on July 11, 2013, active support for PHP 5.4 ended on September 14, 2014, and active support for PHP 5.5 ended on June 20, 2015. The only [actively supported version of PHP](http://php.net/supported-versions.php) at the time of writing is PHP 5.6.
 
+## Support for PHP 7
+
+PHPUnit 5 is supported on PHP 7.
+
 ## Obtaining PHPUnit 5.0
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
