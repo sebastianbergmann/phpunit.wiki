@@ -36,7 +36,7 @@ According to [our release process](https://github.com/sebastianbergmann/phpunit/
 
 Active support for PHP 5.3 ended on July 11, 2013, active support for PHP 5.4 ended on September 14, 2014, and active support for PHP 5.5 ended on June 20, 2015. The only [actively supported version of PHP](http://php.net/supported-versions.php) at the time of writing is PHP 5.6.
 
-PHPUnit 5, which is scheduled for December 4, 2015, will no longer support PHP 5.3, PHP 5.4, and PHP 5.5. As PHPUnit [follows](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#stable-release) [Semantic Versioning](http://semver.org/spec/v2.0.0.html) the major version number must be incremented when the minimum required version of PHP is increased.
+PHPUnit 5, which is scheduled for October 2, 2015, will no longer support PHP 5.3, PHP 5.4, and PHP 5.5. As PHPUnit [follows](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#stable-release) [Semantic Versioning](http://semver.org/spec/v2.0.0.html) the major version number must be incremented when the minimum required version of PHP is increased.
 
 #### Removal of deprecated functionality
 
