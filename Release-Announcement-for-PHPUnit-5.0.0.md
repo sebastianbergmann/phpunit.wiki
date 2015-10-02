@@ -2,11 +2,14 @@ The PHPUnit development team announces the immediate availability of PHPUnit 5.0
 
 ## New Features
 
-TBD
+* A `@small` test can now optionally be marked as risky when it executes code that performs I/O operations (requires Xdebug 3)
+* Added the `assertFinite()`, `assertInfinite()` and `assertNan()` assertions
+* Support for deep-cloning of results passed between tests using `@depends`
+* Expectations on mock objects passed via `@depends` are now also evaluated for the depending test
 
 ## Changes
 
-TBD
+* It is now mandatory to configure a whitelist for code coverage analysis
 
 ## Removal of deprecated functionality
 
