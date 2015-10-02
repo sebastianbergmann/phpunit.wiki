@@ -23,7 +23,7 @@ Functionality that was marked as deprecated in PHPUnit 4 has been removed in PHP
 
 According to [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#php-version-requirement), PHPUnit must be compatible with all versions of PHP that are actively supported by the PHP project.
 
-Active support for PHP 5.3 ended on July 11, 2013, active support for PHP 5.4 ended on September 14, 2014, and active support for PHP 5.5 ended on June 20, 2015. The only [actively supported version of PHP](http://php.net/supported-versions.php) at the time of writing is PHP 5.6.
+Active support for PHP 5.3 ended on July 11, 2013, active support for PHP 5.4 ended on September 14, 2014, and active support for PHP 5.5 ended on June 20, 2015. The only [actively supported version of PHP](http://php.net/supported-versions.php) as of October 2015 is PHP 5.6.
 
 ## Support for PHP 7
 
