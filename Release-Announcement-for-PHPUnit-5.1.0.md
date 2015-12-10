@@ -6,8 +6,6 @@ The PHPUnit development team announces the immediate availability of PHPUnit 5.1
 
 ## Changes
 
-* `setUpBeforeClass()` is now invoked after all methods annotated with `@beforeClass`
-* `setUp()` is now invoked after all methods annotated with `@before`
 * Warnings such as `No tests found in class "Test"` are now properly implemented
 
 ## Obtaining PHPUnit 5.1
