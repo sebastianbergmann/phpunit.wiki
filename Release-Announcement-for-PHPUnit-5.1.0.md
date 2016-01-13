@@ -31,4 +31,4 @@ PHPUnit 6, which is scheduled for ~~August 5, 2016~~ February 3, 2017, will no l
 
 #### Support for PHPUnit 5
 
-Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 5 will receive bug fixes until August 4, 2017.
+Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 5 will receive bug fixes until ~~August 5, 2017~~ February 3, 2017.
