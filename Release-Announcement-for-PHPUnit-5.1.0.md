@@ -1,4 +1,4 @@
-The PHPUnit development team announces the immediate availability of PHPUnit 5.1.0. This release adds new features, removes existing features, and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/5.1/ChangeLog-5.1.md).
+The PHPUnit development team announces the immediate availability of PHPUnit 5.1.0. This release adds new features and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/5.1/ChangeLog-5.1.md).
 
 ## New Features
 
