@@ -2,7 +2,20 @@ The PHPUnit development team announces the immediate availability of PHPUnit 5.2
 
 ## New Features
 
+* A test that does not execute the code it wants to test (as expressed using the `@covers` annotation) can now be optionally marked as risky
+* A test that performs an assertion on a test double can now be optionally marked as risky
+* The `PHPUnit_Framework_TestCase::expectException()`, `PHPUnit_Framework_TestCase::expectExceptionCode()`, `PHPUnit_Framework_TestCase::expectExceptionMessage()`, and `PHPUnit_Framework_TestCase::expectExceptionMessageRegExp()` methods have been added for programmatically setting expectations for exceptions
+* The `@requires` annotation now supports PHP extension versions
+* The annotations that control the ignoring of code coverage can now be disabled
+
 ## Changes
+
+* The `PHPUnit_Framework_TestCase::setExpectedException()` method has been deprecated
+* The `checkForUnintentionallyCoveredCode` configuration setting has been deprecated (use `beStrictAboutCoversAnnotation` instead)
+
+## Removed
+
+* The `mapTestClassNameToCoveredClassName` configuration setting has been removed
 
 ## Obtaining PHPUnit 5.2
 
