@@ -4,7 +4,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 * New features must be developed in feature branches
 * When a feature is ready, the respective feature branch will be merged to the `master` branch
-* Nightly builds from the `master` branch are available at `https://phar.phpunit.de/phpunit-beta.phar`
+* Nightly builds from the `master` branch are available at `https://phar.phpunit.de/phpunit-nightly.phar`
 
 # Stable Release
 
