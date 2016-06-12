@@ -2,13 +2,13 @@ The PHPUnit development team announces the immediate availability of PHPUnit 5.4
 
 ## New Features
 
-* The `PHPUnit_Framework_TestCase::createMock()` method was added for creating a test double. The creation of this test double is performed using best practice defaults (it is not possible to create a mock for a class or interface that does not exist, the `__construct()` and `__clone()` methods of the original class are not executed and the arguments passed to a method of the test double will not be cloned). If these defaults are not what you need then you can use the `getMockBuilder()` method to customize the test double generation using a fluent interface. 
+* The `PHPUnit\Framework\TestCase::createMock()` method was added for creating a test double. The creation of this test double is performed using best practice defaults (it is not possible to create a mock for a class or interface that does not exist, the `__construct()` and `__clone()` methods of the original class are not executed and the arguments passed to a method of the test double will not be cloned). If these defaults are not what you need then you can use the `getMockBuilder()` method to customize the test double generation using a fluent interface. 
 * The configuration option `registerMockObjectsFromTestArgumentsRecursively` was added. When set to `true` (its default is `false`) arrays and objects graphs passed into tests using `@dataProvider` are recursively scanned for mock objects so that they can be retain their behavior and expectations set up in the data provider when they are used in the test method.
 
 ## Changes
 
-* The `PHPUnit_Framework_TestCase::getMock()` method has been deprecated. Please use `PHPUnit_Framework_TestCase::createMock()` or `PHPUnit_Framework_TestCase::getMockBuilder()` instead.
-* The `PHPUnit_Framework_TestCase::getMockWithoutInvokingTheOriginalConstructor()` method has been deprecated. Please use `PHPUnit_Framework_TestCase::createMock()` instead.
+* The `PHPUnit\Framework\TestCase::getMock()` method has been deprecated. Please use `PHPUnit\Framework\TestCase::createMock()` or `PHPUnit\Framework\TestCase::getMockBuilder()` instead.
+* The `PHPUnit\Framework\TestCase::getMockWithoutInvokingTheOriginalConstructor()` method has been deprecated. Please use `PHPUnit\Framework\TestCase::createMock()` instead.
 
 ## Obtaining PHPUnit 5.4
 
