@@ -19,3 +19,9 @@ PHPUnit 6 will no longer support PHP 5. There will also be quite a few, potentia
 ### Support for PHPUnit 5
 
 Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 5.7 will receive bug fixes until February 2, 2018.
+
+### Support for PHPUnit 4.8
+
+Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 4.8 will receive bug fixes until February, 3 2017.
+
+If you use Chef, Puppet, or a similar tool to download and install a PHPUnit 4.8 PHP archive (PHAR) then please change the URL from `https://phar.phpunit.de/phpunit-old.phar` to `https://phar.phpunit.de/phpunit-4.8.phar`. The URL `https://phar.phpunit.de/phpunit-old.phar` will not be offered in the future anymore. It will continue to work for now and it will always redirect to the latest version of PHPUnit 4.8.
