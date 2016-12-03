@@ -19,3 +19,7 @@ PHPUnit 6.0 requires PHP 7.0; using the latest version of PHP is highly recommen
 ## Support for PHPUnit 5.7
 
 Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 5.7 will receive bug fixes until February 2, 2018.
+
+## End of Life for PHPUnit 4.8
+
+Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 4.8 has reached End of Life as of February, 3 2017 and will no longer receive bug fixes.
