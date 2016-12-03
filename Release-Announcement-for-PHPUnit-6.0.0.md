@@ -23,3 +23,5 @@ Following [our release process](https://github.com/sebastianbergmann/phpunit/wik
 ## End of Life for PHPUnit 4.8
 
 Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 4.8 has reached End of Life as of February, 3 2017 and will no longer receive bug fixes.
+
+If you use Chef, Puppet, or a similar tool to download and install a PHPUnit 4.8 PHP archive (PHAR) then please change the URL from `https://phar.phpunit.de/phpunit-old.phar` to `https://phar.phpunit.de/phpunit-4.8.phar`. The URL `https://phar.phpunit.de/phpunit-old.phar` will not be offered in the future anymore. It will continue to work for now and it will always redirect to the latest version of PHPUnit 4.8.
