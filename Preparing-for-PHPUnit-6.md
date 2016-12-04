@@ -9,7 +9,7 @@ As of December 3, 2016 there are three versions of PHP that are actively support
 
 As you can see above, active support for PHP 5 from the PHP project ends on December 31, 2016. This is the reason why the next version of PHPUnit will no longer support PHP 5. Please refer to the website of the PHP project for more information on the [actively supported versions of PHP](http://php.net/supported-versions.php).
 
-As PHPUnit [follows](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#stable-release) [Semantic Versioning](http://semver.org/spec/v2.0.0.html) the major version number must be incremented when the minimum required version of PHP is increased.
+We increment the major version number of PHPUnit when the minimum required version of PHP is increased. And because a new major version allows for breaking changes we use the opportunity to change default behaviour and remove deprecated functionality.
 
 The next version of PHPUnit will be PHPUnit 6. PHPUnit 6.0.0 will be released on February, 3 2017. The support for PHPUnit 4.8 ends on that same day. Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 5.7 will receive bug fixes until February 2, 2018.
 
@@ -52,4 +52,4 @@ You can also use Composer to install a development version of PHPUnit 6:
 }
 ```
 
-All users of PHPUnit are encouraged to test PHPUnit 6 while it is being developed and report any bugs and incompatibilities in the [issue tracker](https://github.com/sebastianbergmann/phpunit/issues). Thank you for helping us make PHPUnit better.
+All users of PHPUnit are encouraged to test PHPUnit 6 while it is being developed and report any bugs in the [issue tracker](https://github.com/sebastianbergmann/phpunit/issues). Thank you for helping us make PHPUnit better.
