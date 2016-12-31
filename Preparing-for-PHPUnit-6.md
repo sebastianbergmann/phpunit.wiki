@@ -1,6 +1,6 @@
 As of December 3, 2016 there are two supported versions of PHPUnit:
 * PHPUnit 5.7 is the *current stable* release. It is supported on PHP 5.6, PHP 7.0, and PHP 7.1. The support for PHPUnit 5.7 ends on February 2, 2018.
-* PHPUnit 4.8 is the *old stable* release. It is supported on PHP 5.3, PHP 5.4, PHP 5.5, and PHP 5.6. The support for PHP 4.8 ends on February 3, 2017.
+* PHPUnit 4.8 is the *old stable* release. It is supported on PHP 5.3, PHP 5.4, PHP 5.5, and PHP 5.6. The support for PHPUnit 4.8 ends on February 3, 2017.
 
 As of December 3, 2016 there are three versions of PHP that are actively supported by the PHP project:
 * PHP 7.1 is actively supported until December 1, 2018.
