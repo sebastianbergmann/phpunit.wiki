@@ -19,7 +19,7 @@ The next version of PHPUnit will be PHPUnit 6. PHPUnit 6.0.0 will be released on
 
 If you use Chef, Puppet, or a similar tool to download and install a PHP archive (PHAR) of PHPUnit then you should change the download URL you use.
 
-For PHPUnit 5.7 use `https://phar.phpunit.de/phpunit-5.7.phar` instead of `https://phar.phpunit.de/phpunit.phar`. If you continue to use `https://phar.phpunit.de/phpunit.phar` then you would install PHPUnit 6 as soon as it is available. Considering the [significant changes](https://github.com/sebastianbergmann/phpunit/blob/master/ChangeLog-6.0.md) introduced in PHPUnit this is most likely not what you want.
+For PHPUnit 5.7 use `https://phar.phpunit.de/phpunit-5.7.phar` instead of `https://phar.phpunit.de/phpunit.phar`. If you continue to use `https://phar.phpunit.de/phpunit.phar` then you would install PHPUnit 6 as soon as it is available. Considering the [significant changes](https://github.com/sebastianbergmann/phpunit/blob/master/ChangeLog-6.0.md) introduced in PHPUnit 6 this is most likely not what you want.
 
 For PHPUnit 4.8 use `https://phar.phpunit.de/phpunit-4.8.phar` instead of `https://phar.phpunit.de/phpunit-old.phar`. The URL `https://phar.phpunit.de/phpunit-old.phar` will not be offered in the future anymore. It will continue to work for now and it will always redirect to the latest version of PHPUnit 4.8.
 
