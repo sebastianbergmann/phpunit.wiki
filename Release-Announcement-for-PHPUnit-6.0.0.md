@@ -25,3 +25,15 @@ Following [our release process](https://github.com/sebastianbergmann/phpunit/wik
 Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 4.8 has reached End of Life as of February, 3 2017 and will no longer receive bug fixes.
 
 If you use Chef, Puppet, or a similar tool to download and install a PHPUnit 4.8 PHP archive (PHAR) then please change the URL from `https://phar.phpunit.de/phpunit-old.phar` to `https://phar.phpunit.de/phpunit-4.8.phar`. The URL `https://phar.phpunit.de/phpunit-old.phar` will not be offered in the future anymore. It will continue to work for now and it will always redirect to the latest version of PHPUnit 4.8.
+
+## Looking Ahead
+
+The goal of our [[release process|Release Process]] is to deliver new features into the hands of our users every two months. The next release with new features will be [PHPUnit 6.1](https://github.com/sebastianbergmann/phpunit/milestones/PHPUnit%206.1). It is currently in development and will become stable on April 7, 2017.
+
+### PHPUnit 7
+
+PHPUnit 7, which is scheduled for February 2, 2018, will no longer support PHP 7.0.
+
+#### Support for PHPUnit 6
+
+Following [our release process](https://github.com/sebastianbergmann/phpunit/wiki/Release-Process#support), PHPUnit 6 will receive bug fixes until February 8, 2019.
