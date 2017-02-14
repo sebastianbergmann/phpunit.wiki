@@ -20,7 +20,7 @@
 * [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] (March 7, 2014)
 
 # Other Announcements
-* [[Preparing for PHPUnit 6]]
+* [[Preparing for PHPUnit 6]] (December 3, 2016)
 * [[End of Life for PEAR Installation Method]] (April 21, 2014)
 
 # Documents
