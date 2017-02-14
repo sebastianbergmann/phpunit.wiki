@@ -1,4 +1,4 @@
-# Announcements
+# Release Announcements
 
 * [[PHPUnit 6.0|Release Announcement for PHPUnit 6.0.0]] (February 3, 2017)
 * [[PHPUnit 5.7|Release Announcement for PHPUnit 5.7.0]] (December 2, 2016)
@@ -17,10 +17,12 @@
 * [[PHPUnit 4.3|Release Announcement for PHPUnit 4.3.0]] (October 3, 2014)
 * [[PHPUnit 4.2|Release Announcement for PHPUnit 4.2.0]] (August 8, 2014)
 * [[PHPUnit 4.1|Release Announcement for PHPUnit 4.1.0]] (May 2, 2014)
-* [[End of Life for PEAR Installation Method]] (April 21, 2014)
 * [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] (March 7, 2014)
+
+# Other Announcements
+* [[Preparing for PHPUnit 6]]
+* [[End of Life for PEAR Installation Method]] (April 21, 2014)
 
 # Documents
 
 * [[Release Process]]
-* [[Preparing for PHPUnit 6]]
