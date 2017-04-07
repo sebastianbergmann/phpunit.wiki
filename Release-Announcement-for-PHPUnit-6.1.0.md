@@ -1,4 +1,4 @@
-The PHPUnit development team announces the immediate availability of PHPUnit 6.1.0. This release adds new features, changes and removes existing features, and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/6.0/ChangeLog-6.1.md).
+The PHPUnit development team announces the immediate availability of PHPUnit 6.1.0. This release adds new features, changes and removes existing features, and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/6.1/ChangeLog-6.1.md).
 
 ## Obtaining PHPUnit 6.1
 
