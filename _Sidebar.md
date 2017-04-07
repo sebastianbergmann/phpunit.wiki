@@ -1,5 +1,6 @@
 # Release Announcements
 
+* [[PHPUnit 6.1|Release Announcement for PHPUnit 6.1.0]] (April 7, 2017)
 * [[PHPUnit 6.0|Release Announcement for PHPUnit 6.0.0]] (February 3, 2017)
 * [[PHPUnit 5.7|Release Announcement for PHPUnit 5.7.0]] (December 2, 2016)
 * [[PHPUnit 5.6|Release Announcement for PHPUnit 5.6.0]] (October 7, 2016)
