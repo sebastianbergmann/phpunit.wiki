@@ -1,5 +1,9 @@
 The PHPUnit development team announces the immediate availability of PHPUnit 6.5.0. This release adds new features and fixes bugs. A detailed list of changes is available [here](https://github.com/sebastianbergmann/phpunit/blob/6.5/ChangeLog-6.5.md).
 
+## Backwards Compatibility Issues
+
+* The `phpunit-mock-objects` component now uses namespaces. For instance, `PHPUnit_Framework_MockObject_MockObject` is now `PHPUnit\Framework\MockObject\MockObject`. For compatibility, an alias from `PHPUnit_Framework_MockObject_MockObject` to `PHPUnit\Framework\MockObject\MockObject` exists. This alias will be removed in time for PHPUnit 7.
+
 ## Obtaining PHPUnit 6.5
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit-6.5.phar), make it executable, and put it into your `$PATH`, for instance.
