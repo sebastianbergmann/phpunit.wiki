@@ -20,6 +20,10 @@ The support for minor version `X.Y` ends when minor version `X.(Y+1)` is release
 
 A new major version drops support for versions of PHP that are [no longer actively supported](https://secure.php.net/supported-versions.php) by the PHP project.
 
+### Git Branches
+
+Git branches for versions of PHPUnit that are no longer maintained are deleted.
+
 ## Deprecation and Removal of Features
 
 Features are removed in three stages:
