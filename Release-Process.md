@@ -1,5 +1,7 @@
 PHPUnit follows [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
 
+Classes annotated with `@internal` are not considered part of PHPUnit's public API and are therefore not subject to the rules of Semantic Versioning.
+
 ## Release Schedule
 
 A new stable release is released every two months:
